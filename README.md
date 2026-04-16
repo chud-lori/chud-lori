@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%">
+---
 
 <div align="center">
 
@@ -11,7 +11,7 @@
 
 </div>
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+---
 
 ### Tech Stack
 
@@ -33,7 +33,7 @@
 ![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
 ![Grafana](https://img.shields.io/badge/Grafana-0D1117?style=for-the-badge&logo=grafana&logoColor=F46800)
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+---
 
 ### GitHub Stats
 
@@ -47,7 +47,7 @@
 
 </div>
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+---
 
 <div align="center">
 
@@ -55,4 +55,4 @@
 
 </div>
 
-<img src="https://i.imgur.com/dBaSKWF.gif" height="40" width="100%">
+---
