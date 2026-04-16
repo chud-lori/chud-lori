@@ -1,55 +1,59 @@
-# I'm Lori
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Lori&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32)
 
-**Senior Software Engineer @ 99.co | Go, Python, Systems at Scale**
+<div align="center">
 
-[![Linkedin Badge](https://img.shields.io/badge/-linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/chud-lori/)](https://www.linkedin.com/in/chud-lori/)
-[![Blog](https://img.shields.io/badge/blog-lori.my.id-blue?style=flat-square)](https://lori.my.id/)
-[![Profile](https://img.shields.io/badge/profile-profile.lori.my.id-green?style=flat-square)](https://profile.lori.my.id/)
-[![Medium](https://img.shields.io/badge/-medium-black?style=flat-square&logo=Medium&logoColor=white)](https://chud-lori.medium.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Senior+Software+Engineer;Go+%7C+Python+%7C+Systems+at+Scale;Building+things+that+serve+millions&font=Fira+Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&pause=1000&size=22)](https://git.io/typing-svg)
 
-Backend software engineer based in Indonesia. Currently a Senior Software Engineer at 99.co, developing property technology systems serving 70+ million users. Previously worked in FinTech at Kredivo (core banking) and Jublia (AI event matching). Currently open to new opportunities.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chud-lori)
+[![Blog](https://img.shields.io/badge/Blog-lori.my.id-blue?style=for-the-badge&logo=hashnode&logoColor=white)](https://lori.my.id/)
+[![Medium](https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium&logoColor=white)](https://chud-lori.medium.com)
+[![Profile](https://img.shields.io/badge/Profile-profile.lori.my.id-green?style=for-the-badge)](https://profile.lori.my.id/)
 
-- 🔭 Currently building search optimization & microservices at **99.co** serving 70M+ users
-- 🌱 Learning: System Design, Low Level, AI (LangChain, RAG), Security/CTF
-- ⚡ Languages: Go, Python, PHP, JavaScript, C, SQL, Rust
-- 💬 Ask me about: backend architecture, microservices, observability, tech, literature, philosophy
-- 📝 I write at [lori.my.id](https://lori.my.id/)
+</div>
 
-## Experience
+---
 
-| Period | Role | Company |
-|--------|------|---------|
-| Sep 2025 - Present | Senior Software Engineer | 99.co |
-| Dec 2024 - Sep 2025 | Freelance Backend Engineer | Indonesia |
-| Sep - Dec 2024 | Backend Engineer | Kredivo |
-| Jan 2022 - Aug 2024 | Backend Engineer | Jublia |
-| Aug 2021 - Aug 2022 | Research Assistant | Universitas Muhammadiyah Surakarta |
+### Tech Stack
 
-## Tech Stack
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
-**Backend:** Clean Architecture, REST, gRPC, Microservices, FastAPI, Laravel, Circuit Breaker
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 
-**Data:** PostgreSQL, Elasticsearch, MongoDB, Redis, RabbitMQ, Protobuf
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
-**Cloud & Infra:** AWS (SQS, IVS), Kubernetes, Docker, Nginx, Linux, CI/CD
+---
 
-**Observability & AI:** New Relic, Grafana/Loki, LangChain, LlamaIndex, RAG, TensorFlow
+### GitHub Stats
 
-**Practices:** SOLID, TDD, Security/CTF, Code Review, Mentoring
+<div align="center">
 
-## Featured Projects
+[![GitHub Streak](https://streak-stats.demolab.com?user=chud-lori&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
-- [**Ethok-Ethok**](https://ethok.lori.my.id) - Social deduction party game with 1000+ word pairs
-- [**Finan App**](https://finance.lori.my.id) - Personal finance tracker with smart categorization
-- [**SinepilStream**](https://sinepil.lori.my.id) - Self-hosted movie streaming aggregator
-- **Go Boilerplate** - Production-ready Clean Architecture template with REST, gRPC, circuit breakers
-- **Rusty Requester** - Lightweight API client built with Rust & egui
-- **Blog MCP Server** - AI-searchable knowledge base of 100+ blog posts (Python, ChromaDB)
+![Stats](https://github-readme-stats.vercel.app/api?username=chud-lori&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 
-## Recent Writing
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=chud-lori&theme=react-dark&hide_border=true)
 
-- [The System Operator Shift: Why AI Agents Won't Replace Senior Engineers](https://lori.my.id) (Mar 2026)
-- [Memory Locality: Optimize Your Go Code](https://lori.my.id) (Aug 2025)
-- [Building an Observability Pipeline for Go with Grafana, Loki & Promtail](https://lori.my.id) (Jan 2025)
+</div>
 
-> Lori
+---
+
+<div align="center">
+
+![Views](https://komarev.com/ghpvc/?username=chud-lori&color=0e75b6&style=flat-square)
+
+</div>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer)
