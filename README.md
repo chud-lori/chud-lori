@@ -1,61 +1,55 @@
-### Hi there 👋
-
 # I'm Lori
 
-[![Linkedin Badge](https://img.shields.io/badge/-linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/nur-chudlori-aziz/)](https://www.linkedin.com/in/nur-chudlori-aziz/)
-[![Gmail Badge](https://img.shields.io/badge/-email-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:imlori000@gmail.com)](mailto:nchudlori@gmail.com)
-[![Website](https://img.shields.io/badge/my_blog-lori.my.id-blue)](https://lori.my.id/)
+**Senior Software Engineer @ 99.co | Go, Python, Systems at Scale**
 
+[![Linkedin Badge](https://img.shields.io/badge/-linkedin-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/chud-lori/)](https://www.linkedin.com/in/chud-lori/)
+[![Blog](https://img.shields.io/badge/blog-lori.my.id-blue?style=flat-square)](https://lori.my.id/)
+[![Profile](https://img.shields.io/badge/profile-profile.lori.my.id-green?style=flat-square)](https://profile.lori.my.id/)
+[![Medium](https://img.shields.io/badge/-medium-black?style=flat-square&logo=Medium&logoColor=white)](https://chud-lori.medium.com)
 
+Backend software engineer based in Indonesia. Currently a Senior Software Engineer at 99.co, developing property technology systems serving 70+ million users. Previously worked in FinTech at Kredivo (core banking) and Jublia (AI event matching). Currently open to new opportunities.
 
-## Hi 👋,
+- 🔭 Currently building search optimization & microservices at **99.co** serving 70M+ users
+- 🌱 Learning: System Design, Low Level, AI (LangChain, RAG), Security/CTF
+- ⚡ Languages: Go, Python, PHP, JavaScript, C, SQL, Rust
+- 💬 Ask me about: backend architecture, microservices, observability, tech, literature, philosophy
+- 📝 I write at [lori.my.id](https://lori.my.id/)
 
-I'm Lori, I'm a software engineer 👨‍💻 who is passionate about back end technologies and open source. I'm also a self proclaimed writer
-🏄‍♂️ check my writings on https://lori.my.id/.
+## Experience
 
-- 🔭 I’m currently working on Back End
-- 🌱 I’m currently learning System Design, Low Level, AI, and Security
-- 💬 Ask me about: tech, literature, and philosophy
-- 😄 Pronouns: he/him
-- ⚡ Languages: Python, Golang, PHP, Javascript, C++
+| Period | Role | Company |
+|--------|------|---------|
+| Sep 2025 - Present | Senior Software Engineer | 99.co |
+| Dec 2024 - Sep 2025 | Freelance Backend Engineer | Indonesia |
+| Sep - Dec 2024 | Backend Engineer | Kredivo |
+| Jan 2022 - Aug 2024 | Backend Engineer | Jublia |
+| Aug 2021 - Aug 2022 | Research Assistant | Universitas Muhammadiyah Surakarta |
+
+## Tech Stack
+
+**Backend:** Clean Architecture, REST, gRPC, Microservices, FastAPI, Laravel, Circuit Breaker
+
+**Data:** PostgreSQL, Elasticsearch, MongoDB, Redis, RabbitMQ, Protobuf
+
+**Cloud & Infra:** AWS (SQS, IVS), Kubernetes, Docker, Nginx, Linux, CI/CD
+
+**Observability & AI:** New Relic, Grafana/Loki, LangChain, LlamaIndex, RAG, TensorFlow
+
+**Practices:** SOLID, TDD, Security/CTF, Code Review, Mentoring
+
+## Featured Projects
+
+- [**Ethok-Ethok**](https://ethok.lori.my.id) - Social deduction party game with 1000+ word pairs
+- [**Finan App**](https://finance.lori.my.id) - Personal finance tracker with smart categorization
+- [**SinepilStream**](https://sinepil.lori.my.id) - Self-hosted movie streaming aggregator
+- **Go Boilerplate** - Production-ready Clean Architecture template with REST, gRPC, circuit breakers
+- **Rusty Requester** - Lightweight API client built with Rust & egui
+- **Blog MCP Server** - AI-searchable knowledge base of 100+ blog posts (Python, ChromaDB)
+
+## Recent Writing
+
+- [The System Operator Shift: Why AI Agents Won't Replace Senior Engineers](https://lori.my.id) (Mar 2026)
+- [Memory Locality: Optimize Your Go Code](https://lori.my.id) (Aug 2025)
+- [Building an Observability Pipeline for Go with Grafana, Loki & Promtail](https://lori.my.id) (Jan 2025)
 
 > Lori
-
-<!--
-**chud-lori/chud-lori** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-
-<!--
-![My github stats](https://github-readme-stats.vercel.app/api?username=chud-lori&count_private=true&show_icons=true&line_height=40)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chud-lori)](https://github.com/chud-lori/github-readme-stats)
-
-NOTE: Top languages does not indicate my skill level or something like that, it's a github metric of which languages I have the most code on github
-
-### :fire: My Stats :
-<p align="center">
-<a href="https://github.com/chud-lori">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=chud-lori&show_icons=true&theme=synthwave&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=chud-lori&layout=compact&langs_count=8&theme=synthwave"/>
-</a>
-</p>
-
-## 📈 Activity Graph
-<p align="center">
-<a href="https://github.com/chud-lori">
- <img src="https://github-readme-activity-graph.vercel.app/graph?username=chud-lori&theme=dracula&area=true&hide_border=true#gh-dark-mode-only" width="100%" height="50%">
-</a>
-</p>
--->
